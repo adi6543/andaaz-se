@@ -7,6 +7,7 @@ class TranscribeResult:
     provider: str
     language: str
     transcript: str
+    warning: str | None = None
 
 
 class Transcriber(ABC):
